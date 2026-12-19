@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>rivnakm@rivcloud.io</email>
+		<name>Michael Rivnak</name>
+	</maintainer>
+	<use>
+		<flag name="kpart">Build the KParts plugin for embedding the terminal in Qt Widgets applications</flag>
+	</use>
+	<upstream>
+		<remote-id type="kde-invent">utilities/kwi</remote-id>
+	</upstream>
+</pkgmetadata>

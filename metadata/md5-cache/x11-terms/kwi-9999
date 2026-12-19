@@ -1,0 +1,15 @@
+BDEPEND=>=dev-qt/qttools-6.11.0:6[linguist] test? ( sys-apps/dbus ) app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.29.0:* >=dev-vcs/git-1.8.2.1[curl]
+DEFINED_PHASES=compile configure info install nofetch prepare test unpack
+DEPEND=>=dev-libs/kirigami-addons-1.11:6 >=dev-libs/libghostty-vt-1.0.1:= >=dev-qt/qtbase-6.11.0:6[concurrent,dbus,gui,network,widgets] >=dev-qt/qtdeclarative-6.11.0:6 >=dev-qt/qtshadertools-6.11.0:6 >=dev-qt/qtsvg-6.11.0:6 >=kde-frameworks/kcolorscheme-6.29.0:6 >=kde-frameworks/kconfig-6.29.0:6 >=kde-frameworks/kcoreaddons-6.29.0:6 >=kde-frameworks/kdbusaddons-6.29.0:6 >=kde-frameworks/kguiaddons-6.29.0:6 >=kde-frameworks/ki18n-6.29.0:6 >=kde-frameworks/kio-6.29.0:6 >=kde-frameworks/kirigami-6.29.0:6 >=kde-frameworks/kitemmodels-6.29.0:6 >=kde-frameworks/knotifications-6.29.0:6 >=kde-frameworks/kpty-6.29.0:6 >=kde-frameworks/kwindowsystem-6.29.0:6 >=dev-libs/kirigami-app-components-1.1:6 kpart? ( >=kde-frameworks/kiconthemes-6.29.0:6 >=kde-frameworks/kparts-6.29.0:6 >=kde-frameworks/kwidgetsaddons-6.29.0:6 >=kde-frameworks/kxmlgui-6.29.0:6 ) dev-qt/qtbase:6
+DESCRIPTION=Modern and fast terminal emulator built on libghostty-vt and KDE Frameworks
+EAPI=8
+HOMEPAGE=https://invent.kde.org/utilities/kwi
+INHERIT=ecm kde.org
+IUSE=+kpart debug test
+LICENSE=|| ( GPL-2 GPL-3 ) || ( LGPL-2.1 LGPL-3 )
+PROPERTIES=live
+RDEPEND=>=dev-libs/kirigami-addons-1.11:6 >=dev-libs/libghostty-vt-1.0.1:= >=dev-qt/qtbase-6.11.0:6[concurrent,dbus,gui,network,widgets] >=dev-qt/qtdeclarative-6.11.0:6 >=dev-qt/qtshadertools-6.11.0:6 >=dev-qt/qtsvg-6.11.0:6 >=kde-frameworks/kcolorscheme-6.29.0:6 >=kde-frameworks/kconfig-6.29.0:6 >=kde-frameworks/kcoreaddons-6.29.0:6 >=kde-frameworks/kdbusaddons-6.29.0:6 >=kde-frameworks/kguiaddons-6.29.0:6 >=kde-frameworks/ki18n-6.29.0:6 >=kde-frameworks/kio-6.29.0:6 >=kde-frameworks/kirigami-6.29.0:6 >=kde-frameworks/kitemmodels-6.29.0:6 >=kde-frameworks/knotifications-6.29.0:6 >=kde-frameworks/kpty-6.29.0:6 >=kde-frameworks/kwindowsystem-6.29.0:6 >=dev-libs/kirigami-app-components-1.1:6 kpart? ( >=kde-frameworks/kiconthemes-6.29.0:6 >=kde-frameworks/kparts-6.29.0:6 >=kde-frameworks/kwidgetsaddons-6.29.0:6 >=kde-frameworks/kxmlgui-6.29.0:6 ) || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6
+RESTRICT=!test? ( test )
+SLOT=6
+_eclasses_=toolchain-funcs	58a918e3a42d0156f010dcfd43725be5	flag-o-matic	fd3558f73f6503093adee69adf41020d	multiprocessing	45d0620f25c2f063ad6276ecd9ed9399	ninja-utils	d063ea1900a793f93eb095010d6d9156	xdg-utils	42869b3c8d86a70ef3cf75165a395e09	cmake	3530055400d05e64deaba3042af30af6	virtualx	9741d451eb64ea8bb9faee90d68a9b68	ecm	03a053449c50724fc93f867926f113f1	eapi9-pipestatus	d2c134036ac31c3085aebc9147f572bd	git-r3	e6c2f983e006e805160436c75a0c1562	kde.org	83d81f56e21d7fcdb6319ad4cf7cec16
+_md5_=fd5c65de40d8a5c41088b6297b650cf4

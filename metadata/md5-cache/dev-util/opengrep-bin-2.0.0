@@ -1,0 +1,10 @@
+DEFINED_PHASES=install
+DESCRIPTION=Static analysis engine for semantic code pattern matching (Semgrep fork)
+EAPI=8
+HOMEPAGE=https://www.opengrep.dev/ https://github.com/opengrep/opengrep
+KEYWORDS=-* ~amd64 ~arm64
+LICENSE=LGPL-2.1
+RESTRICT=bindist mirror splitdebug strip
+SLOT=0
+SRC_URI=amd64? ( https://github.com/opengrep/opengrep/releases/download/v2.0.0/opengrep_linux_x86 -> opengrep-bin-2.0.0 ) arm64? ( https://github.com/opengrep/opengrep/releases/download/v2.0.0/opengrep_linux_aarch64 -> opengrep-bin-2.0.0 )
+_md5_=1171401f858a64fa345b0647e7bd35c6

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>rivnakm@rivcloud.io</email>
+		<name>Michael Rivnak</name>
+	</maintainer>
+	<use>
+		<flag name="sdl2">Enable gamepad support via SDL2</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">dekomote/vermouth</remote-id>
+	</upstream>
+</pkgmetadata>

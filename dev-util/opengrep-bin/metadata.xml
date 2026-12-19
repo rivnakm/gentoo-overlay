@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>rivnakm@rivcloud.io</email>
+		<name>Michael Rivnak</name>
+	</maintainer>
+	<longdescription lang="en">
+		Opengrep is a fork of Semgrep that performs fast, syntax-aware
+		pattern matching over source code. Patterns are written at the AST
+		level, so a single rule matches a construct regardless of formatting
+		or variable naming, across a large number of supported languages.
+		The engine is a single self-contained executable providing the
+		scan, ci, lsp, test, and validate subcommands.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">opengrep/opengrep</remote-id>
+	</upstream>
+</pkgmetadata>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>rivnakm@rivcloud.io</email>
+		<name>Michael Rivnak</name>
+	</maintainer>
+	<longdescription lang="en">
+		A hand-drawn, chalky watercolor icon theme for KDE. The icons are
+		scalable and installed under /usr/share/icons/Wonderbrushed. Only the
+		final .png artwork is packaged; the Krita/Designer sources kept in the
+		upstream repository are not installed.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">Bhavneeth-Games/Wonderbrushed</remote-id>
+	</upstream>
+</pkgmetadata>
