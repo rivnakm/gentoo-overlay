@@ -1,0 +1,20 @@
+diff --git a/SASM.pro b/SASM.pro
+index 9bab27e..4d1d823 100644
+--- a/SASM.pro
++++ b/SASM.pro
+@@ -25,7 +25,6 @@ bsd {
+     data.path = $$DATADIR/sasm/
+     shortcutfiles.files += BSD/share/applications/sasm.desktop
+     shortcutfiles.path = $$DATADIR/applications/
+-    docfiles.files += BSD/share/doc/sasm/changelog.gz
+     docfiles.files += BSD/share/doc/sasm/copyright
+     docfiles.path = $$DATADIR/doc/sasm/
+ } else {
+@@ -36,7 +35,6 @@ bsd {
+     data.path = $$DATADIR/sasm/
+     shortcutfiles.files += Linux/share/applications/sasm.desktop
+     shortcutfiles.path = $$DATADIR/applications/
+-    docfiles.files += Linux/share/doc/sasm/changelog.gz
+     docfiles.files += Linux/share/doc/sasm/copyright
+     docfiles.path = $$DATADIR/doc/sasm/
+ }

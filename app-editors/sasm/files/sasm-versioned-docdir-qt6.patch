@@ -1,0 +1,30 @@
+diff --git a/SASM.pro b/SASM.pro
+index 9bab27e..4ec384e 100644
+--- a/SASM.pro
++++ b/SASM.pro
+@@ -9,6 +9,7 @@ QT       += core gui core5compat widgets
+ TARGET = sasm
+ TEMPLATE = app
+ 
++VERSION = $$[VERSION]
+ PREFIX = $$[PREFIX]
+ isEmpty(PREFIX) {
+   PREFIX = /usr
+@@ -27,7 +28,7 @@ bsd {
+     shortcutfiles.path = $$DATADIR/applications/
+     docfiles.files += BSD/share/doc/sasm/changelog.gz
+     docfiles.files += BSD/share/doc/sasm/copyright
+-    docfiles.path = $$DATADIR/doc/sasm/
++    docfiles.path = $$DATADIR/doc/sasm-$$VERSION/
+ } else {
+     binfile.files += sasm
+     binfile.files += Linux/bin/*
+@@ -38,7 +39,7 @@ bsd {
+     shortcutfiles.path = $$DATADIR/applications/
+     docfiles.files += Linux/share/doc/sasm/changelog.gz
+     docfiles.files += Linux/share/doc/sasm/copyright
+-    docfiles.path = $$DATADIR/doc/sasm/
++    docfiles.path = $$DATADIR/doc/sasm-$$VERSION/
+ }
+ 
+ INSTALLS += binfile

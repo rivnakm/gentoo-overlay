@@ -1,0 +1,12 @@
+diff --git a/SASM.pro b/SASM.pro
+index 9bab27e..b2a6fe1 100644
+--- a/SASM.pro
++++ b/SASM.pro
+@@ -30,7 +30,6 @@ bsd {
+     docfiles.path = $$DATADIR/doc/sasm/
+ } else {
+     binfile.files += sasm
+-    binfile.files += Linux/bin/*
+     binfile.path = $$BINDIR
+     data.files += Linux/share/sasm/*
+     data.path = $$DATADIR/sasm/
